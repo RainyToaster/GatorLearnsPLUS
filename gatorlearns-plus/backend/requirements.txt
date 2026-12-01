@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+google-genai>=1.33
+python-dotenv>=1.0
+numpy>=1.26
+scikit-learn>=1.4
+pypdf>=4.0
+# Better retrieval. Optional: remove this line if the install is too slow,
+# and the app falls back to TF-IDF automatically.
+sentence-transformers>=3.0
